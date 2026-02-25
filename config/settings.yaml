@@ -1,0 +1,82 @@
+# Hand Gesture Controller Settings
+
+# General Settings
+window_title: "Hand Gesture Controller"
+camera_id: 0
+
+# Smoothing Settings
+smoothing_factor: 0.2
+max_smoothing_error: 5
+
+# Action Cooldown (seconds)
+click_cooldown: 0.35
+scroll_cooldown: 0.2
+volume_cooldown: 0.5
+
+# Hand Detection Settings
+max_num_hands: 2
+min_detection_confidence: 0.75
+min_tracking_confidence: 0.75
+
+# Gesture Detection Settings
+thumb_tip_id: 4
+index_tip_id: 8
+middle_tip_id: 12
+ring_tip_id: 16
+pinky_tip_id: 20
+
+# Mouse Movement Settings
+mouse_sensitivity: 1.0
+mouse_smoothing: true
+
+# Click Gestures
+left_click_gesture: "INDEX_MIDDLE"
+right_click_gesture: "INDEX_MIDDLE_RING"
+double_click_gesture: "INDEX_MIDDLE_DOUBLE"
+
+# Scroll Settings
+scroll_gesture: "PALM_OPEN"
+scroll_sensitivity: 1.5
+
+# Volume Control Settings
+volume_gesture: "THUMB_INDEX"
+volume_up_threshold: 70
+volume_down_threshold: 40
+
+# Display Settings
+overlay_enabled: true
+overlay_opacity: 0.7
+overlay_font_size: 1
+overlay_font_color: [0, 255, 0]
+
+# Debug Settings
+debug_mode: false
+fps_display: true
+landmark_display: true
+
+# Performance Settings
+max_frame_rate: 30
+enable_gpu: false
+
+# Gesture Profiles
+profiles:
+  right_hand:
+    mouse_enabled: true
+    scroll_enabled: true
+    volume_enabled: true
+    gestures:
+      move: "INDEX_ONLY"
+      left_click: "INDEX_MIDDLE"
+      right_click: "INDEX_MIDDLE_RING"
+      scroll: "PALM_OPEN"
+      volume: "THUMB_INDEX"
+  left_hand:
+    mouse_enabled: false
+    scroll_enabled: true
+    volume_enabled: true
+    gestures:
+      move: "NONE"
+      left_click: "NONE"
+      right_click: "NONE"
+      scroll: "PALM_OPEN"
+      volume: "THUMB_INDEX"
